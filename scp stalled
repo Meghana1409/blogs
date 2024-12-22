@@ -1,0 +1,11 @@
+Scp stalled: 
+
+scp source_file remoteserver:destinationpath 
+
+source_file                                                                        0%    0     0.0KB/s   --:-- ETA 
+
+Destination server: 
+
+$sudo su - 
+
+$nmtui  --> edit connections-->wired connection1 -->ethernet[show]-->MTU –(increse count)bytes (eg “1500”)--> ipv6 configuration <Disabled>-->ok 
