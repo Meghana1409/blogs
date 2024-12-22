@@ -1,0 +1,43 @@
+Change datetime or timezone 
+
+]$ timedatectl 
+
+               Local time: Sat 2024-08-17 00:04:25 EDT 
+
+           Universal time: Sat 2024-08-17 04:04:25 UTC 
+
+                 RTC time: Sat 2024-08-17 04:04:25 
+
+                Time zone: America/New_York (EDT, -0400) 
+
+System clock synchronized: yes 
+
+              NTP service: active 
+
+          RTC in local TZ: no 
+
+]$ timedatectl list-timezones| grep -i kolkata 
+
+Asia/Kolkata 
+
+]# timedatectl set-timezone Asia/Kolkata 
+
+]# timedatectl 
+
+               Local time: Sat 2024-08-17 09:37:17 IST 
+
+           Universal time: Sat 2024-08-17 04:07:17 UTC 
+
+                 RTC time: Sat 2024-08-17 04:07:17 
+
+                Time zone: Asia/Kolkata (IST, +0530) 
+
+System clock synchronized: yes 
+
+              NTP service: active 
+
+          RTC in local TZ: no 
+
+ 
+
+ 
